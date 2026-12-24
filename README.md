@@ -47,6 +47,7 @@ This repo collects awesome AI tools.
 | Microsoft Copilot| Microsoft's AI assistant.|[URL](https://copilot.microsoft.com/)|Free|
 | Le Chat| Mistral.ai's conversational, AI chat service|[URL](https://chat.mistral.ai/chat)|Free|
 | qwen | Alibaba's AI assistant. Includes QwQ-32B, Qwen2.5-Max, Qwen2.5-Plus, Qwen2.5-VL-72B-Instruct and other Qwen LLMs|[URL](https://chat.qwen.ai/)|Free|
+| Seb AI | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; API https://sebaioffical.lovable.app/api/sebaiapi, tools and reasoning supported, all models trained by Seb AI Inc. |[URL](https://sebaioffical.lovable.app)|Freemium|
 
 ### AI Search engine
 | Name | Description | Links | Fees |  
